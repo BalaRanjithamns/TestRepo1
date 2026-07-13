@@ -1,0 +1,64 @@
+T&A - PROD LogicApp
+
+NE
+hre-eun-prod-taa-rg-0001 - ASG (1)
+hre-eun-prod-taa-rg-0002 - LA (34)
+hre-eun-prod-taa-rg-0003 - FA (11)
+
+I3292-Accruals-OHCM-BY-CD-prod-eun
+I3292-Accruals-OHCM-BY-ROI-V2-prod-eun
+I3292-Accruals-OHCM-BY-ROI-prod-eun
+I3292-Accruals-OHCM-BY-Retail-V2-prod-eun
+I3292-Accruals-OHCM-BY-Retail-prod-eun
+I3493-CM-OHCM-UKRV2-PROD-EUN
+I3493-CP-OHCM-UKRV2-PROD-EUN
+I3493-ColProc-OHCM-BY-CD-prod-eun
+I3493-ColProc-OHCM-BY-ROI-V2-prod-eun
+I3493-ColProc-OHCM-BY-ROI-prod-eun
+I3493-ColleagueMaster-OHCM-BY-CD-prod-eun
+I3493-ColleagueMaster-OHCM-BY-ROI-V2-prod-eun
+I3493-ColleagueMaster-OHCM-BY-ROI-prod-eun
+I3493-ColleagueMaster-OHCM-BY-Retail-prod-eun
+I3493-ColleagueProcesssor-OHCM-BY-Retail-prod-eun
+I3494-LTOR-OHCM-BY-CD-prod-eun
+I3494-LTOR-OHCM-BY-Retail-V2-prod-eun
+I3494-LTOR-OHCM-BY-Retail-prod-eun
+I3511-PayExports-BYROI-MEGAPAY-prod-eun
+I3650-STDHRS-OHCM-WPT-UKR-prod-eun
+I3652-OHCM-CHL-CD-prod-eun
+I3857-CDPayAcc-BY-SharePoint-prod-eun
+InterfaceFileTransfer-BYRTL-Inbound-prod-eun
+InterfaceFiletransfers-BYRTL-Outbound-prod-eun
+
+-------------------------------------------------
+WE
+hre-euw-dr-taa-rg-0001 - LA (24)
+hre-euw-dr-taa-rg-0002 - FA(10)
+
+I3292-Accruals-OHCM-BY-CD-prod-euw
+I3292-Accruals-OHCM-BY-ROI-V2-prod-euw
+I3292-Accruals-OHCM-BY-ROI-prod-euw
+I3292-Accruals-OHCM-BY-Retail-V2-prod-euw
+I3292-Accruals-OHCM-BY-Retail-prod-euw
+I3493-CM-OHCM-UKRV2-PROD-EUW
+I3493-CP-OHCM-UKRV2-PROD-EUW
+I3493-ColProc-OHCM-BY-CD-prod-euw
+I3493-ColProc-OHCM-BY-ROI-V2-prod-euw
+I3493-ColProc-OHCM-BY-ROI-prod-euw
+I3493-ColleagueMaster-OHCM-BY-CD-prod-euw
+I3493-ColleagueMaster-OHCM-BY-ROI-V2-prod-euw
+I3493-ColleagueMaster-OHCM-BY-ROI-prod-euw
+I3493-ColleagueMaster-OHCM-BY-Retail-prod-euw
+I3493-ColleagueProcesssor-OHCM-BY-Retail-prod-euw
+I3494-LTOR-OHCM-BY-CD-prod-euw
+I3494-LTOR-OHCM-BY-Retail-V2-prod-euw
+I3494-LTOR-OHCM-BY-Retail-prod-euw
+I3511-PayExports-BYROI-MEGAPAY-prod-euw
+I3650-STDHRS-OHCM-WPT-UKR-prod-euw
+I3857-CDPayAcc-BY-SharePoint-prod-euw
+InterfaceFileTransfer-BYRTL-Inbound-prod-euw
+InterfaceFiletransfers-BYRTL-Outbound-prod-euw
+
+
+
+
